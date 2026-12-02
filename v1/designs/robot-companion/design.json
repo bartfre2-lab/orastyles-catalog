@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "id": "robot-companion",
+  "name": "Robot Companion",
+  "categories": [
+    "animated",
+    "digital"
+  ],
+  "publish": true,
+  "license": "original",
+  "canvas": {
+    "w": 240,
+    "h": 280,
+    "shape": "rounded"
+  },
+  "background": {
+    "frames": [
+      "bg/robot_00.png",
+      "bg/robot_01.png",
+      "bg/robot_02.png",
+      "bg/robot_03.png",
+      "bg/robot_04.png",
+      "bg/robot_05.png",
+      "bg/robot_06.png",
+      "bg/robot_07.png"
+    ],
+    "interval_ms": 125
+  },
+  "styles": {
+    "ampm": {
+      "file": "styles/ampm.png",
+      "frames": 4,
+      "key": "#0a122c"
+    },
+    "battery": {
+      "file": "styles/battery.png",
+      "frames": 5,
+      "key": "#0a122c"
+    },
+    "big_digits": {
+      "file": "styles/big_digits.png",
+      "frames": 14,
+      "key": "#0a122c"
+    },
+    "bluetooth": {
+      "file": "styles/bluetooth.png",
+      "frames": 2,
+      "key": "#0a122c"
+    },
+    "label_battery": {
+      "file": "styles/label_battery.png",
+      "frames": 2,
+      "key": "#0a122c"
+    },
+    "label_bpm": {
+      "file": "styles/label_bpm.png",
+      "frames": 2,
+      "key": "#0a122c"
+    },
+    "label_steps": {
+      "file": "styles/label_steps.png",
+      "frames": 2,
+      "key": "#0a122c"
+    },
+    "pct": {
+      "file": "styles/pct.png",
+      "frames": 1,
+      "key": "#0a122c"
+    },
+    "small_digits": {
+      "file": "styles/small_digits.png",
+      "frames": 14,
+      "key": "#0a122c"
+    },
+    "unit": {
+      "file": "styles/unit.png",
+      "frames": 2,
+      "key": "#0a122c"
+    },
+    "weather": {
+      "file": "styles/weather.png",
+      "frames": 16,
+      "key": "#0a122c"
+    },
+    "weekday": {
+      "file": "styles/weekday.png",
+      "frames": 14,
+      "key": "#0a122c"
+    }
+  },
+  "components": [
+    {
+      "kind": "time.hour",
+      "style": "big_digits",
+      "anchor": "top-left",
+      "x": 0.116667,
+      "y": 0.703571,
+      "edge": "keep"
+    },
+    {
+      "kind": "time.minute",
+      "style": "big_digits",
+      "anchor": "top-left",
+      "x": 0.55,
+      "y": 0.703571,
+      "edge": "keep"
+    },
+    {
+      "kind": "battery.icon",
+      "style": "battery",
+      "anchor": "top-left",
+      "x": 0.041667,
+      "y": 0.039286,
+      "edge": "keep"
+    },
+    {
+      "kind": "bluetooth.icon",
+      "style": "bluetooth",
+      "anchor": "top-left",
+      "x": 0.891667,
+      "y": 0.025,
+      "edge": "keep"
+    },
+    {
+      "kind": "date.month",
+      "style": "small_digits",
+      "anchor": "top-left",
+      "x": 0.266667,
+      "y": 0.135714,
+      "edge": "keep"
+    },
+    {
+      "kind": "date.day",
+      "style": "small_digits",
+      "anchor": "top-left",
+      "x": 0.383333,
+      "y": 0.135714,
+      "edge": "keep"
+    },
+    {
+      "kind": "date.weekday",
+      "style": "weekday",
+      "anchor": "top-left",
+      "x": 0.05,
+      "y": 0.128571,
+      "edge": "keep"
+    },
+    {
+      "kind": "time.ampm",
+      "style": "ampm",
+      "anchor": "top-left",
+      "x": 0.625,
+      "y": 0.032143,
+      "edge": "keep"
+    },
+    {
+      "kind": "heart.rate",
+      "style": "small_digits",
+      "anchor": "top-left",
+      "x": 0.0875,
+      "y": 0.932143,
+      "edge": "keep"
+    },
+    {
+      "kind": "weather.icon",
+      "style": "weather",
+      "anchor": "top-left",
+      "x": 0.616667,
+      "y": 0.114286,
+      "edge": "keep"
+    },
+    {
+      "kind": "weather.temp",
+      "style": "small_digits",
+      "anchor": "top-left",
+      "x": 0.733333,
+      "y": 0.132143,
+      "edge": "keep"
+    },
+    {
+      "kind": "weather.unit",
+      "style": "unit",
+      "anchor": "top-left",
+      "x": 0.85,
+      "y": 0.128571,
+      "edge": "keep"
+    },
+    {
+      "kind": "heart.icon",
+      "style": "label_bpm",
+      "anchor": "top-left",
+      "x": 0.208333,
+      "y": 0.942857,
+      "edge": "keep"
+    },
+    {
+      "kind": "steps.count",
+      "style": "small_digits",
+      "anchor": "top-left",
+      "x": 0.4,
+      "y": 0.932143,
+      "edge": "keep"
+    },
+    {
+      "kind": "steps.label",
+      "style": "label_steps",
+      "anchor": "top-left",
+      "x": 0.595833,
+      "y": 0.942857,
+      "edge": "keep"
+    },
+    {
+      "kind": "calories.count",
+      "style": "small_digits",
+      "anchor": "top-left",
+      "x": 0.791667,
+      "y": 0.932143,
+      "edge": "keep"
+    },
+    {
+      "kind": "battery.label",
+      "style": "label_battery",
+      "anchor": "top-left",
+      "x": 0.225,
+      "y": 0.05,
+      "edge": "keep"
+    },
+    {
+      "kind": "battery.percent",
+      "style": "small_digits",
+      "anchor": "top-left",
+      "x": 0.408333,
+      "y": 0.032143,
+      "edge": "keep"
+    },
+    {
+      "kind": "battery.percent_sign",
+      "style": "pct",
+      "anchor": "top-left",
+      "x": 0.525,
+      "y": 0.032143,
+      "edge": "keep"
+    }
+  ],
+  "requires": [
+    {
+      "name": "animation",
+      "fallback": "static-background"
+    }
+  ],
+  "vendor": {
+    "ute": {
+      "dial_id": 9900001
+    }
+  },
+  "meta": {
+    "author": "OraStyles",
+    "source": "Drawn from scratch by source/gen_robot_art.ps1 (System.Drawing); no third-party art.",
+    "notes": "Sprites are authored on the panel colour #0a122c, which is also the colour of the HUD panels in the background, so edge='keep'."
+  }
+}

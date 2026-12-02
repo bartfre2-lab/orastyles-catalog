@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "id": "cyber-hud",
+  "name": "Cyber HUD",
+  "categories": [
+    "animated",
+    "gaming"
+  ],
+  "publish": true,
+  "license": "original",
+  "canvas": {
+    "w": 240,
+    "h": 280,
+    "shape": "rounded"
+  },
+  "background": {
+    "frames": [
+      "bg/f00.png",
+      "bg/f01.png",
+      "bg/f02.png",
+      "bg/f03.png",
+      "bg/f04.png",
+      "bg/f05.png",
+      "bg/f06.png",
+      "bg/f07.png",
+      "bg/f08.png",
+      "bg/f09.png",
+      "bg/f10.png",
+      "bg/f11.png",
+      "bg/f12.png",
+      "bg/f13.png",
+      "bg/f14.png",
+      "bg/f15.png",
+      "bg/f16.png",
+      "bg/f17.png",
+      "bg/f18.png",
+      "bg/f19.png",
+      "bg/f20.png",
+      "bg/f21.png",
+      "bg/f22.png",
+      "bg/f23.png"
+    ],
+    "interval_ms": 100,
+    "min_frames": 24,
+    "min_colors": 16
+  },
+  "styles": {
+    "time_hour": {
+      "file": "styles/time_hour.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "time_minute": {
+      "file": "styles/time_minute.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "date_month": {
+      "file": "styles/date_month.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "date_day": {
+      "file": "styles/date_day.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "battery_percent": {
+      "file": "styles/battery_percent.png",
+      "frames": 14,
+      "key": "#10282e"
+    },
+    "weather_temp": {
+      "file": "styles/weather_temp.png",
+      "frames": 14,
+      "key": "#10282e"
+    },
+    "heart_rate": {
+      "file": "styles/heart_rate.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "steps_count": {
+      "file": "styles/steps_count.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "calories_count": {
+      "file": "styles/calories_count.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "date_weekday": {
+      "file": "styles/date_weekday.png",
+      "frames": 14,
+      "key": "#0a1a1e"
+    },
+    "battery_percent_sign": {
+      "file": "styles/battery_percent_sign.png",
+      "frames": 1,
+      "key": "#10282e"
+    },
+    "weather_unit": {
+      "file": "styles/weather_unit.png",
+      "frames": 2,
+      "key": "#10282e"
+    },
+    "weather_icon": {
+      "file": "styles/weather_icon.png",
+      "frames": 16,
+      "key": "#0a1a1e"
+    },
+    "bluetooth_icon": {
+      "file": "styles/bluetooth_icon.png",
+      "frames": 2,
+      "key": "#10282e"
+    },
+    "battery_icon": {
+      "file": "styles/battery_icon.png",
+      "frames": 5,
+      "key": "#10282e"
+    }
+  },
+  "components": [
+    {
+      "kind": "time.hour",
+      "style": "time_hour",
+      "anchor": "top-left",
+      "x": 0.0875,
+      "y": 0.628571,
+      "edge": "keep"
+    },
+    {
+      "kind": "time.minute",
+      "style": "time_minute",
+      "anchor": "top-left",
+      "x": 0.529167,
+      "y": 0.628571,
+      "edge": "keep"
+    },
+    {
+      "kind": "date.month",
+      "style": "date_month",
+      "anchor": "top-left",
+      "x": 0.5375,
+      "y": 0.035714,
+      "edge": "keep"
+    },
+    {
+      "kind": "date.day",
+      "style": "date_day",
+      "anchor": "top-left",
+      "x": 0.6625,
+      "y": 0.035714,
+      "edge": "keep"
+    },
+    {
+      "kind": "battery.percent",
+      "style": "battery_percent",
+      "anchor": "top-left",
+      "x": 0.058333,
+      "y": 0.517857,
+      "edge": "keep"
+    },
+    {
+      "kind": "weather.temp",
+      "style": "weather_temp",
+      "anchor": "top-left",
+      "x": 0.725,
+      "y": 0.517857,
+      "edge": "keep"
+    },
+    {
+      "kind": "heart.rate",
+      "style": "heart_rate",
+      "anchor": "top-left",
+      "x": 0.133333,
+      "y": 0.892857,
+      "edge": "keep"
+    },
+    {
+      "kind": "steps.count",
+      "style": "steps_count",
+      "anchor": "top-left",
+      "x": 0.375,
+      "y": 0.892857,
+      "edge": "keep"
+    },
+    {
+      "kind": "calories.count",
+      "style": "calories_count",
+      "anchor": "top-left",
+      "x": 0.679167,
+      "y": 0.892857,
+      "edge": "keep"
+    },
+    {
+      "kind": "date.weekday",
+      "style": "date_weekday",
+      "anchor": "top-left",
+      "x": 0.3625,
+      "y": 0.035714,
+      "edge": "keep"
+    },
+    {
+      "kind": "battery.percent_sign",
+      "style": "battery_percent_sign",
+      "anchor": "top-left",
+      "x": 0.183333,
+      "y": 0.517857,
+      "edge": "keep"
+    },
+    {
+      "kind": "weather.unit",
+      "style": "weather_unit",
+      "anchor": "top-left",
+      "x": 0.85,
+      "y": 0.517857,
+      "edge": "keep"
+    },
+    {
+      "kind": "weather.icon",
+      "style": "weather_icon",
+      "anchor": "top-left",
+      "x": 0.254167,
+      "y": 0.028571,
+      "edge": "keep"
+    },
+    {
+      "kind": "bluetooth.icon",
+      "style": "bluetooth_icon",
+      "anchor": "top-left",
+      "x": 0.841667,
+      "y": 0.142857,
+      "edge": "keep"
+    },
+    {
+      "kind": "battery.icon",
+      "style": "battery_icon",
+      "anchor": "top-left",
+      "x": 0.2,
+      "y": 0.139286,
+      "edge": "keep"
+    }
+  ],
+  "requires": [
+    {
+      "name": "animation",
+      "fallback": "static-background"
+    }
+  ],
+  "vendor": {
+    "ute": {
+      "dial_id": 9900002
+    }
+  },
+  "meta": {
+    "author": "OraStyles",
+    "source": "final_face/ (own art: character, icons, HUD), rendered by final_face/mockups; no third-party art.",
+    "notes": "24 unquantised background frames; the compiler's budget fitter chooses the shared palette so the file fits 1 MiB. min_frames = 24 keeps the animation smooth."
+  },
+  "preview": {
+    "align": "right"
+  }
+}

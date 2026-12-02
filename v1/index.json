@@ -1,1 +1,98 @@
-{ "version": 2, "updated": "2026-12-02T00:00:00Z", "designs": [] }
+{
+  "designs": [
+    {
+      "animated": true,
+      "builds": {
+        "OSW-801": {
+          "bytes": 973570,
+          "file": "builds/OSW-801/cyber-hud.bin",
+          "format": "ute-v2",
+          "frames": 24,
+          "interval_ms": 100,
+          "preview": "builds/OSW-801/cyber-hud.png",
+          "preview_anim": "builds/OSW-801/cyber-hud.anim.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "1860d5761a5b17a7401f3aaa6adcddd3409b614ceb18c86997659891b1d7f3d8",
+          "thumb": "builds/OSW-801/cyber-hud.thumb.png",
+          "verification": "hardware-verified"
+        },
+        "OSW-801_in": {
+          "bytes": 973570,
+          "file": "builds/OSW-801_in/cyber-hud.bin",
+          "format": "ute-v2",
+          "frames": 24,
+          "interval_ms": 100,
+          "preview": "builds/OSW-801_in/cyber-hud.png",
+          "preview_anim": "builds/OSW-801_in/cyber-hud.anim.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "1860d5761a5b17a7401f3aaa6adcddd3409b614ceb18c86997659891b1d7f3d8",
+          "thumb": "builds/OSW-801_in/cyber-hud.thumb.png",
+          "verification": "unverified"
+        }
+      },
+      "categories": [
+        "animated",
+        "gaming"
+      ],
+      "category": "animated",
+      "id": "cyber-hud",
+      "name": "Cyber HUD",
+      "note": "24 unquantised background frames; the compiler's budget fitter chooses the shared palette so the file fits 1 MiB. min_frames = 24 keeps the animation smooth.",
+      "tags": []
+    },
+    {
+      "animated": true,
+      "builds": {
+        "OSW-801": {
+          "bytes": 177204,
+          "file": "builds/OSW-801/robot-companion.bin",
+          "format": "ute-v2",
+          "frames": 8,
+          "interval_ms": 125,
+          "preview": "builds/OSW-801/robot-companion.png",
+          "preview_anim": "builds/OSW-801/robot-companion.anim.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "757870e9355712c65cec649fd0a50f25d293f983c043444b5ddbdf09d7b9b2cc",
+          "thumb": "builds/OSW-801/robot-companion.thumb.png",
+          "verification": "hardware-verified"
+        },
+        "OSW-801_in": {
+          "bytes": 177204,
+          "file": "builds/OSW-801_in/robot-companion.bin",
+          "format": "ute-v2",
+          "frames": 8,
+          "interval_ms": 125,
+          "preview": "builds/OSW-801_in/robot-companion.png",
+          "preview_anim": "builds/OSW-801_in/robot-companion.anim.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "757870e9355712c65cec649fd0a50f25d293f983c043444b5ddbdf09d7b9b2cc",
+          "thumb": "builds/OSW-801_in/robot-companion.thumb.png",
+          "verification": "unverified"
+        }
+      },
+      "categories": [
+        "animated",
+        "digital"
+      ],
+      "category": "animated",
+      "id": "robot-companion",
+      "name": "Robot Companion",
+      "note": "Sprites are authored on the panel colour #0a122c, which is also the colour of the HUD panels in the background, so edge='keep'.",
+      "tags": []
+    }
+  ],
+  "updated": "2026-12-02T16:50:48Z",
+  "version": 2
+}
