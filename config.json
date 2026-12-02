@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "catalog_url": "https://bartfre2-lab.github.io/orastyles-catalog/v1/",
+  "fallback_urls": [],
+  "min_app_version": "0.0.0",
+  "notice": null,
+  "ads": { "enabled": false, "placements": {} },
+  "updated": "2026-12-02T00:00:00Z"
+}
