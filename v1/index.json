@@ -40,11 +40,26 @@
         "animated",
         "gaming"
       ],
-      "category": "animated",
+      "category": "cyberpunk",
+      "created": "2026-12-02",
+      "description": {
+        "ar": "لوحة مستقبلية متوهجة مع شخصية متحركة بأسلوب الأنمي. الوقت والتاريخ والخطوات والبطارية بنظرة واحدة.",
+        "en": "A glowing sci-fi dashboard with an animated anime-style character. Time, date, steps and battery at a glance.",
+        "fr": "Un tableau de bord futuriste lumineux avec un personnage animé de style anime. Heure, date, pas et batterie d'un coup d'œil.",
+        "review": [
+          "ar"
+        ]
+      },
       "id": "cyber-hud",
       "name": "Cyber HUD",
-      "note": "24 unquantised background frames; the compiler's budget fitter chooses the shared palette so the file fits 1 MiB. min_frames = 24 keeps the animation smooth.",
-      "tags": []
+      "tags": [
+        "anime",
+        "hud",
+        "neon",
+        "animated"
+      ],
+      "title": "Cyber HUD",
+      "updated": "2026-12-02"
     },
     {
       "animated": true,
@@ -86,13 +101,152 @@
         "animated",
         "digital"
       ],
-      "category": "animated",
+      "category": "gaming",
+      "created": "2026-12-02",
+      "description": {
+        "ar": "روبوت صغير ودود يعيش على معصمك ويتفاعل مع مرور الوقت. مرح ومتحرك وسهل القراءة.",
+        "en": "A friendly little robot that lives on your wrist and reacts as time passes. Playful, animated and easy to read.",
+        "fr": "Un petit robot sympathique qui vit à votre poignet et réagit au fil du temps. Ludique, animé et facile à lire.",
+        "review": [
+          "ar"
+        ]
+      },
       "id": "robot-companion",
       "name": "Robot Companion",
-      "note": "Sprites are authored on the panel colour #0a122c, which is also the colour of the HUD panels in the background, so edge='keep'.",
-      "tags": []
+      "tags": [
+        "robot",
+        "cute",
+        "pixel",
+        "animated"
+      ],
+      "title": "Robot Companion",
+      "updated": "2026-12-02"
     }
   ],
-  "updated": "2026-12-02T16:50:48Z",
+  "store": {
+    "categories": [
+      {
+        "id": "minimalist",
+        "name": {
+          "ar": "بسيط",
+          "en": "Minimalist",
+          "fr": "Minimaliste"
+        },
+        "order": 1,
+        "review": [
+          "ar"
+        ]
+      },
+      {
+        "id": "anime",
+        "name": {
+          "ar": "أنمي",
+          "en": "Anime",
+          "fr": "Anime"
+        },
+        "order": 2,
+        "review": [
+          "ar"
+        ]
+      },
+      {
+        "id": "cyberpunk",
+        "name": {
+          "ar": "سايبربانك",
+          "en": "Cyberpunk",
+          "fr": "Cyberpunk"
+        },
+        "order": 3,
+        "review": [
+          "ar"
+        ]
+      },
+      {
+        "id": "gaming",
+        "name": {
+          "ar": "ألعاب",
+          "en": "Gaming",
+          "fr": "Gaming"
+        },
+        "order": 4,
+        "review": [
+          "ar"
+        ]
+      },
+      {
+        "id": "sports",
+        "name": {
+          "ar": "رياضة",
+          "en": "Sports",
+          "fr": "Sports"
+        },
+        "order": 5,
+        "review": [
+          "ar"
+        ]
+      },
+      {
+        "id": "moroccan-football",
+        "name": {
+          "ar": "كرة القدم المغربية",
+          "en": "Moroccan Football",
+          "fr": "Football marocain"
+        },
+        "order": 6,
+        "review": [
+          "ar"
+        ]
+      },
+      {
+        "id": "classic",
+        "name": {
+          "ar": "كلاسيكي",
+          "en": "Classic",
+          "fr": "Classique"
+        },
+        "order": 7,
+        "review": [
+          "ar"
+        ]
+      },
+      {
+        "id": "luxury",
+        "name": {
+          "ar": "فاخر",
+          "en": "Luxury",
+          "fr": "Luxe"
+        },
+        "order": 8,
+        "review": [
+          "ar"
+        ]
+      }
+    ],
+    "collections": [
+      {
+        "design_ids": [
+          "robot-companion",
+          "cyber-hud"
+        ],
+        "id": "companions",
+        "name": {
+          "ar": "رفاق",
+          "en": "Companions",
+          "fr": "Compagnons"
+        },
+        "review": [
+          "ar"
+        ]
+      }
+    ],
+    "featured": [
+      "cyber-hud"
+    ],
+    "popular": [
+      "cyber-hud",
+      "robot-companion"
+    ]
+  },
+  "updated": "2026-12-02T22:33:05Z",
   "version": 2
 }
