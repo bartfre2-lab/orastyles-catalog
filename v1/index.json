@@ -18,22 +18,6 @@
           "sha256": "1860d5761a5b17a7401f3aaa6adcddd3409b614ceb18c86997659891b1d7f3d8",
           "thumb": "builds/OSW-801/cyber-hud.thumb.png",
           "verification": "hardware-verified"
-        },
-        "OSW-801_in": {
-          "bytes": 973570,
-          "file": "builds/OSW-801_in/cyber-hud.bin",
-          "format": "ute-v2",
-          "frames": 24,
-          "interval_ms": 100,
-          "preview": "builds/OSW-801_in/cyber-hud.png",
-          "preview_anim": "builds/OSW-801_in/cyber-hud.anim.png",
-          "screen": [
-            240,
-            280
-          ],
-          "sha256": "1860d5761a5b17a7401f3aaa6adcddd3409b614ceb18c86997659891b1d7f3d8",
-          "thumb": "builds/OSW-801_in/cyber-hud.thumb.png",
-          "verification": "unverified"
         }
       },
       "categories": [
@@ -79,22 +63,6 @@
           "sha256": "757870e9355712c65cec649fd0a50f25d293f983c043444b5ddbdf09d7b9b2cc",
           "thumb": "builds/OSW-801/robot-companion.thumb.png",
           "verification": "hardware-verified"
-        },
-        "OSW-801_in": {
-          "bytes": 177204,
-          "file": "builds/OSW-801_in/robot-companion.bin",
-          "format": "ute-v2",
-          "frames": 8,
-          "interval_ms": 125,
-          "preview": "builds/OSW-801_in/robot-companion.png",
-          "preview_anim": "builds/OSW-801_in/robot-companion.anim.png",
-          "screen": [
-            240,
-            280
-          ],
-          "sha256": "757870e9355712c65cec649fd0a50f25d293f983c043444b5ddbdf09d7b9b2cc",
-          "thumb": "builds/OSW-801_in/robot-companion.thumb.png",
-          "verification": "unverified"
         }
       },
       "categories": [
@@ -247,6 +215,6 @@
       "robot-companion"
     ]
   },
-  "updated": "2026-12-02T22:33:05Z",
+  "updated": "2026-12-03T11:38:51Z",
   "version": 2
 }
