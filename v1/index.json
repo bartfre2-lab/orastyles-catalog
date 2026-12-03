@@ -44,51 +44,6 @@
       ],
       "title": "Cyber HUD",
       "updated": "2026-12-02"
-    },
-    {
-      "animated": true,
-      "builds": {
-        "OSW-801": {
-          "bytes": 177204,
-          "file": "builds/OSW-801/robot-companion.bin",
-          "format": "ute-v2",
-          "frames": 8,
-          "interval_ms": 125,
-          "preview": "builds/OSW-801/robot-companion.png",
-          "preview_anim": "builds/OSW-801/robot-companion.anim.png",
-          "screen": [
-            240,
-            280
-          ],
-          "sha256": "757870e9355712c65cec649fd0a50f25d293f983c043444b5ddbdf09d7b9b2cc",
-          "thumb": "builds/OSW-801/robot-companion.thumb.png",
-          "verification": "hardware-verified"
-        }
-      },
-      "categories": [
-        "animated",
-        "digital"
-      ],
-      "category": "gaming",
-      "created": "2026-12-02",
-      "description": {
-        "ar": "روبوت صغير ودود يعيش على معصمك ويتفاعل مع مرور الوقت. مرح ومتحرك وسهل القراءة.",
-        "en": "A friendly little robot that lives on your wrist and reacts as time passes. Playful, animated and easy to read.",
-        "fr": "Un petit robot sympathique qui vit à votre poignet et réagit au fil du temps. Ludique, animé et facile à lire.",
-        "review": [
-          "ar"
-        ]
-      },
-      "id": "robot-companion",
-      "name": "Robot Companion",
-      "tags": [
-        "robot",
-        "cute",
-        "pixel",
-        "animated"
-      ],
-      "title": "Robot Companion",
-      "updated": "2026-12-02"
     }
   ],
   "store": {
@@ -193,7 +148,6 @@
     "collections": [
       {
         "design_ids": [
-          "robot-companion",
           "cyber-hud"
         ],
         "id": "companions",
@@ -211,10 +165,9 @@
       "cyber-hud"
     ],
     "popular": [
-      "cyber-hud",
-      "robot-companion"
+      "cyber-hud"
     ]
   },
-  "updated": "2026-12-03T11:38:51Z",
+  "updated": "2026-12-03T11:40:15Z",
   "version": 2
 }
