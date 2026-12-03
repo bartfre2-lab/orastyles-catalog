@@ -28,7 +28,7 @@
       "created": "2026-12-02",
       "description": {
         "ar": "لوحة مستقبلية متوهجة مع شخصية متحركة بأسلوب الأنمي. الوقت والتاريخ والخطوات والبطارية بنظرة واحدة.",
-        "en": "A glowing sci-fi dashboard with an animated anime-style character. Time, date, steps and battery at a glance. [LIVE TEST: this sentence was changed from the PC.]",
+        "en": "A glowing sci-fi dashboard with an animated anime-style character. Time, date, steps and battery at a glance.",
         "fr": "Un tableau de bord futuriste lumineux avec un personnage animé de style anime. Heure, date, pas et batterie d'un coup d'œil.",
         "review": [
           "ar"
@@ -215,6 +215,6 @@
       "robot-companion"
     ]
   },
-  "updated": "2026-12-03T11:41:10Z",
+  "updated": "2026-12-03T11:42:02Z",
   "version": 2
 }
