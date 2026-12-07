@@ -135,6 +135,49 @@
       "animated": false,
       "builds": {
         "OSW-801": {
+          "bytes": 308814,
+          "file": "builds/OSW-801/frosted-dawn-dither.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/frosted-dawn-dither.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "54ffaeb0c62c0b69b0b3b81a4b1bc3f42fa37a8688d6d07d054f0ba5e130180e",
+          "thumb": "builds/OSW-801/frosted-dawn-dither.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "minimal-elegant"
+      ],
+      "category": "minimal-elegant",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Frosted Dawn: ميناء أنيق وبسيط. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "Hours and minutes sit in two frosted glass tiles over peach, lilac and mint light. A soft pastel morning with maximum calm.",
+        "fr": "Frosted Dawn : un cadran épuré et élégant. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "frosted-dawn-dither",
+      "name": "Frosted Dawn",
+      "tags": [
+        "liquid-glass",
+        "abstract-geometry",
+        "light"
+      ],
+      "title": "Frosted Dawn (dithered)",
+      "updated": "2026-12-03"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
           "bytes": 130670,
           "file": "builds/OSW-801/gallery-white.bin",
           "format": "ute-v2",
@@ -593,6 +636,6 @@
       "robot-companion"
     ]
   },
-  "updated": "2026-12-07T22:52:58Z",
+  "updated": "2026-12-07T23:20:36Z",
   "version": 2
 }
