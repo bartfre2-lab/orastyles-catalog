@@ -1,0 +1,189 @@
+{
+  "background": {
+    "dither": "auto",
+    "frames": [
+      "bg/bg.png"
+    ],
+    "interval_ms": 0
+  },
+  "canvas": {
+    "h": 280,
+    "shape": "rounded",
+    "w": 240
+  },
+  "categories": [
+    "retro-gaming"
+  ],
+  "category": "retro-gaming",
+  "components": [
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.hour",
+      "slots": 2,
+      "style": "time_hour",
+      "x": 0.270833,
+      "y": 0.171429
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.minute",
+      "slots": 2,
+      "style": "time_minute",
+      "x": 0.270833,
+      "y": 0.485714
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.weekday",
+      "style": "date_weekday",
+      "x": 0.39375,
+      "y": 0.112946
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.day",
+      "slots": 2,
+      "style": "date_day",
+      "x": 0.4875,
+      "y": 0.109375
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.monthname",
+      "style": "date_monthname",
+      "x": 0.539583,
+      "y": 0.112946
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "steps.count",
+      "slots": 5,
+      "style": "steps_count",
+      "x": 0.161111,
+      "y": 0.871429
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "heart.rate",
+      "slots": 3,
+      "style": "steps_count",
+      "x": 0.466667,
+      "y": 0.871429
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "battery.percent",
+      "slots": 3,
+      "style": "steps_count",
+      "x": 0.722222,
+      "y": 0.871429
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "battery.percent_sign",
+      "style": "battery_percent_sign",
+      "x": 0.788889,
+      "y": 0.877679
+    }
+  ],
+  "created": "2026-12-03",
+  "description": {
+    "ar": "Pixel Stack: ميناء قديم الطراز مستوحى من الألعاب. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+    "en": "Giant bitmap hours over minutes in lime on near-black with a hard offset shadow. Reads from across the room.",
+    "fr": "Pixel Stack : un cadran rétro inspiré des jeux vidéo. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+    "review": [
+      "fr",
+      "ar"
+    ]
+  },
+  "id": "pixel-stack",
+  "license": "original",
+  "meta": {
+    "author": "OraStyles",
+    "source": "Atelier library concept RET-03, rendered by docs/design/library/_src (own art; fonts from installed OFL families); no third-party art."
+  },
+  "name": "Pixel Stack",
+  "preview": {
+    "align": "left",
+    "sample": {
+      "battery.percent": "82",
+      "battery.percent_sign": 0,
+      "date.day": "2",
+      "date.monthname": 11,
+      "date.weekday": 2,
+      "heart.rate": "72",
+      "steps.count": "6482",
+      "time.hour": "10",
+      "time.minute": "09"
+    }
+  },
+  "publish": true,
+  "requires": [
+    {
+      "fallback": "skip-component",
+      "name": "heart-rate"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "month-names"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "steps"
+    }
+  ],
+  "schema": 1,
+  "styles": {
+    "battery_percent_sign": {
+      "alpha": true,
+      "file": "styles/battery_percent_sign.png",
+      "frames": 1
+    },
+    "date_day": {
+      "alpha": true,
+      "file": "styles/date_day.png",
+      "frames": 14
+    },
+    "date_monthname": {
+      "alpha": true,
+      "file": "styles/date_monthname.png",
+      "frames": 24
+    },
+    "date_weekday": {
+      "alpha": true,
+      "file": "styles/date_weekday.png",
+      "frames": 14
+    },
+    "steps_count": {
+      "alpha": true,
+      "file": "styles/steps_count.png",
+      "frames": 14
+    },
+    "time_hour": {
+      "file": "styles/time_hour.png",
+      "frames": 14,
+      "key": "#101018"
+    },
+    "time_minute": {
+      "file": "styles/time_minute.png",
+      "frames": 14,
+      "key": "#101018"
+    }
+  },
+  "tags": [
+    "retro-gaming",
+    "neo-brutalism",
+    "dark"
+  ],
+  "title": "Pixel Stack",
+  "updated": "2026-12-03"
+}

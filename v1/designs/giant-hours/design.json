@@ -1,0 +1,189 @@
+{
+  "background": {
+    "dither": "auto",
+    "frames": [
+      "bg/bg.png"
+    ],
+    "interval_ms": 0
+  },
+  "canvas": {
+    "h": 280,
+    "shape": "rounded",
+    "w": 240
+  },
+  "categories": [
+    "art-creative"
+  ],
+  "category": "art-creative",
+  "components": [
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.hour",
+      "slots": 2,
+      "style": "time_hour",
+      "x": 0.266667,
+      "y": 0.039286
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.minute",
+      "slots": 2,
+      "style": "time_minute",
+      "x": 0.25,
+      "y": 0.489286
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.weekday",
+      "style": "date_weekday",
+      "x": 0.158333,
+      "y": 0.908036
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.day",
+      "slots": 2,
+      "style": "date_day",
+      "x": 0.239583,
+      "y": 0.908036
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.monthname",
+      "style": "date_monthname",
+      "x": 0.275,
+      "y": 0.908036
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "steps.count",
+      "slots": 5,
+      "style": "steps_count",
+      "x": 0.560833,
+      "y": 0.908036
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "heart.rate",
+      "slots": 3,
+      "style": "steps_count",
+      "x": 0.6875,
+      "y": 0.908036
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "battery.percent",
+      "slots": 3,
+      "style": "steps_count",
+      "x": 0.7725,
+      "y": 0.908036
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "battery.percent_sign",
+      "style": "battery_percent_sign",
+      "x": 0.816667,
+      "y": 0.908036
+    }
+  ],
+  "created": "2026-12-03",
+  "description": {
+    "ar": "Giant Hours: ميناء فني وإبداعي. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+    "en": "Hours in black and minutes in red, set so large they nearly fill the face, with a black strip for data. Typography is the whole design.",
+    "fr": "Giant Hours : un cadran créatif et graphique. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+    "review": [
+      "fr",
+      "ar"
+    ]
+  },
+  "id": "giant-hours",
+  "license": "original",
+  "meta": {
+    "author": "OraStyles",
+    "source": "Atelier library concept ART-05, rendered by docs/design/library/_src (own art; fonts from installed OFL families); no third-party art."
+  },
+  "name": "Giant Hours",
+  "preview": {
+    "align": "left",
+    "sample": {
+      "battery.percent": "82",
+      "battery.percent_sign": 0,
+      "date.day": "2",
+      "date.monthname": 11,
+      "date.weekday": 2,
+      "heart.rate": "72",
+      "steps.count": "6482",
+      "time.hour": "10",
+      "time.minute": "09"
+    }
+  },
+  "publish": true,
+  "requires": [
+    {
+      "fallback": "skip-component",
+      "name": "heart-rate"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "month-names"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "steps"
+    }
+  ],
+  "schema": 1,
+  "styles": {
+    "battery_percent_sign": {
+      "alpha": true,
+      "file": "styles/battery_percent_sign.png",
+      "frames": 1
+    },
+    "date_day": {
+      "alpha": true,
+      "file": "styles/date_day.png",
+      "frames": 14
+    },
+    "date_monthname": {
+      "alpha": true,
+      "file": "styles/date_monthname.png",
+      "frames": 24
+    },
+    "date_weekday": {
+      "alpha": true,
+      "file": "styles/date_weekday.png",
+      "frames": 14
+    },
+    "steps_count": {
+      "alpha": true,
+      "file": "styles/steps_count.png",
+      "frames": 14
+    },
+    "time_hour": {
+      "alpha": true,
+      "file": "styles/time_hour.png",
+      "frames": 14
+    },
+    "time_minute": {
+      "alpha": true,
+      "file": "styles/time_minute.png",
+      "frames": 14
+    }
+  },
+  "tags": [
+    "expressive-typography",
+    "neo-brutalism",
+    "colour-led"
+  ],
+  "title": "Giant Hours",
+  "updated": "2026-12-03"
+}

@@ -89,6 +89,178 @@
       "updated": "2026-12-02"
     },
     {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 308814,
+          "file": "builds/OSW-801/frosted-dawn.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/frosted-dawn.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "a7e74bea67ceaf46fc133e6b4249d783dcdad54bf433f43c634ebc28420123c1",
+          "thumb": "builds/OSW-801/frosted-dawn.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "minimal-elegant"
+      ],
+      "category": "minimal-elegant",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Frosted Dawn: ميناء أنيق وبسيط. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "Hours and minutes sit in two frosted glass tiles over peach, lilac and mint light. A soft pastel morning with maximum calm.",
+        "fr": "Frosted Dawn : un cadran épuré et élégant. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "frosted-dawn",
+      "name": "Frosted Dawn",
+      "tags": [
+        "liquid-glass",
+        "abstract-geometry",
+        "light"
+      ],
+      "title": "Frosted Dawn",
+      "updated": "2026-12-03"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 126818,
+          "file": "builds/OSW-801/giant-hours.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/giant-hours.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "3ad6a766d47c4d33044f54b1fff8d106a87b9b645ed9d1f371f59a31ff356866",
+          "thumb": "builds/OSW-801/giant-hours.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "art-creative"
+      ],
+      "category": "art-creative",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Giant Hours: ميناء فني وإبداعي. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "Hours in black and minutes in red, set so large they nearly fill the face, with a black strip for data. Typography is the whole design.",
+        "fr": "Giant Hours : un cadran créatif et graphique. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "giant-hours",
+      "name": "Giant Hours",
+      "tags": [
+        "expressive-typography",
+        "neo-brutalism",
+        "colour-led"
+      ],
+      "title": "Giant Hours",
+      "updated": "2026-12-03"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 72614,
+          "file": "builds/OSW-801/panda-chrono.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/panda-chrono.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "abe4ed4e188030e260737b02f89fd7b7675e860caa61ed458d0a92af86cce5f6",
+          "thumb": "builds/OSW-801/panda-chrono.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "analog-classic"
+      ],
+      "category": "analog-classic",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Panda Chrono: ميناء تناظري كلاسيكي. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "A cream chronograph with a tachymeter ring and dotted hour marks. Red appears only on the register pointers.",
+        "fr": "Panda Chrono : un cadran analogique classique. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "panda-chrono",
+      "name": "Panda Chrono",
+      "tags": [
+        "luxury-horology",
+        "swiss-international",
+        "light"
+      ],
+      "title": "Panda Chrono",
+      "updated": "2026-12-03"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 85448,
+          "file": "builds/OSW-801/pixel-stack.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/pixel-stack.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "88ffdf4fcec402d6c877f3950b5e2eb1eb30a4ffd87ce2c4f4da20edb77b015c",
+          "thumb": "builds/OSW-801/pixel-stack.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "retro-gaming"
+      ],
+      "category": "retro-gaming",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Pixel Stack: ميناء قديم الطراز مستوحى من الألعاب. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "Giant bitmap hours over minutes in lime on near-black with a hard offset shadow. Reads from across the room.",
+        "fr": "Pixel Stack : un cadran rétro inspiré des jeux vidéo. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "pixel-stack",
+      "name": "Pixel Stack",
+      "tags": [
+        "retro-gaming",
+        "neo-brutalism",
+        "dark"
+      ],
+      "title": "Pixel Stack",
+      "updated": "2026-12-03"
+    },
+    {
       "animated": true,
       "builds": {
         "OSW-801": {
@@ -132,6 +304,49 @@
       ],
       "title": "Robot Companion",
       "updated": "2026-12-02"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 92980,
+          "file": "builds/OSW-801/sahara-dawn.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/sahara-dawn.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "fc30dcba9b257342f64db48399effd89f417aeca43cd230e685c2e257032966d",
+          "thumb": "builds/OSW-801/sahara-dawn.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "nature-scenic"
+      ],
+      "category": "nature-scenic",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Sahara Dawn: ميناء بمشهد طبيعي. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "Sand-gold dunes roll away under a peach sunrise, ridge after ridge in warmer tones. The time floats in the clear sky.",
+        "fr": "Sahara Dawn : un cadran paysager inspiré de la nature. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "sahara-dawn",
+      "name": "Sahara Dawn",
+      "tags": [
+        "organic-nature",
+        "abstract-geometry",
+        "colour-led"
+      ],
+      "title": "Sahara Dawn",
+      "updated": "2026-12-03"
     }
   ],
   "store": {
@@ -266,6 +481,6 @@
       "robot-companion"
     ]
   },
-  "updated": "2026-12-07T22:31:48Z",
+  "updated": "2026-12-07T22:38:28Z",
   "version": 2
 }

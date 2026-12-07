@@ -1,0 +1,115 @@
+{
+  "background": {
+    "dither": "auto",
+    "frames": [
+      "bg/bg.png"
+    ],
+    "interval_ms": 0
+  },
+  "canvas": {
+    "h": 280,
+    "shape": "rounded",
+    "w": 240
+  },
+  "categories": [
+    "analog-classic"
+  ],
+  "category": "analog-classic",
+  "components": [
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.day",
+      "slots": 2,
+      "style": "date_day",
+      "x": 0.704167,
+      "y": 0.276786
+    },
+    {
+      "anchor": "top-left",
+      "edge": "reblend",
+      "kind": "time.hand.hour",
+      "pivot_y": 55,
+      "style": "hand_hour",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "anchor": "top-left",
+      "edge": "reblend",
+      "kind": "time.hand.minute",
+      "pivot_y": 92,
+      "style": "hand_minute",
+      "x": 0.5,
+      "y": 0.5
+    },
+    {
+      "anchor": "top-left",
+      "edge": "reblend",
+      "kind": "time.hand.second",
+      "pivot_y": 8,
+      "style": "hand_cap",
+      "x": 0.5,
+      "y": 0.503571
+    }
+  ],
+  "created": "2026-12-03",
+  "description": {
+    "ar": "Panda Chrono: ميناء تناظري كلاسيكي. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+    "en": "A cream chronograph with a tachymeter ring and dotted hour marks. Red appears only on the register pointers.",
+    "fr": "Panda Chrono : un cadran analogique classique. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+    "review": [
+      "fr",
+      "ar"
+    ]
+  },
+  "id": "panda-chrono",
+  "license": "original",
+  "meta": {
+    "author": "OraStyles",
+    "source": "Atelier library concept ANA-02, rendered by docs/design/library/_src (own art; fonts from installed OFL families); no third-party art."
+  },
+  "name": "Panda Chrono",
+  "preview": {
+    "align": "left",
+    "sample": {
+      "date.day": "02"
+    }
+  },
+  "publish": true,
+  "requires": [
+    {
+      "name": "hands"
+    }
+  ],
+  "schema": 1,
+  "styles": {
+    "date_day": {
+      "alpha": true,
+      "file": "styles/date_day.png",
+      "frames": 14
+    },
+    "hand_cap": {
+      "alpha": true,
+      "file": "styles/hand_cap.png",
+      "frames": 1
+    },
+    "hand_hour": {
+      "alpha": true,
+      "file": "styles/hand_hour.png",
+      "frames": 1
+    },
+    "hand_minute": {
+      "alpha": true,
+      "file": "styles/hand_minute.png",
+      "frames": 1
+    }
+  },
+  "tags": [
+    "luxury-horology",
+    "swiss-international",
+    "light"
+  ],
+  "title": "Panda Chrono",
+  "updated": "2026-12-03"
+}
