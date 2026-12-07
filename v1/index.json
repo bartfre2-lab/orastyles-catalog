@@ -135,6 +135,49 @@
       "animated": false,
       "builds": {
         "OSW-801": {
+          "bytes": 130670,
+          "file": "builds/OSW-801/gallery-white.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/gallery-white.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "ab2fa21894a6c29b4ae22f1a38b05cc3da3ba9cd7b0a6955ca52ca40cee8d40f",
+          "thumb": "builds/OSW-801/gallery-white.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "minimal-elegant"
+      ],
+      "category": "minimal-elegant",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Gallery White: ميناء أنيق وبسيط. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "Museum-label layout: small time under a rule, a huge red day number as the headline. Everything is flush left on a strict grid.",
+        "fr": "Gallery White : un cadran épuré et élégant. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "gallery-white",
+      "name": "Gallery White",
+      "tags": [
+        "swiss-international",
+        "editorial-magazine",
+        "light"
+      ],
+      "title": "Gallery White",
+      "updated": "2026-12-03"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
           "bytes": 126818,
           "file": "builds/OSW-801/giant-hours.bin",
           "format": "ute-v2",
@@ -178,7 +221,33 @@
       "animated": false,
       "builds": {
         "OSW-801": {
-          "bytes": 72614,
+          "bytes": 47342,
+          "file": "builds/OSW-801/handtest2.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/handtest2.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "f4db90737bb057b3916b337014a5157ac003b8fc20458c80d6a90f42d57fb8a9",
+          "thumb": "builds/OSW-801/handtest2.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [],
+      "category": "other",
+      "id": "handtest2",
+      "name": "Hand Test 2",
+      "tags": [],
+      "title": "Hand Test 2"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 73012,
           "file": "builds/OSW-801/panda-chrono.bin",
           "format": "ute-v2",
           "frames": 1,
@@ -188,7 +257,7 @@
             240,
             280
           ],
-          "sha256": "abe4ed4e188030e260737b02f89fd7b7675e860caa61ed458d0a92af86cce5f6",
+          "sha256": "02b37d7f5e1336738c62b9f27493d5e2722b554d851dec818d8cb98b730def90",
           "thumb": "builds/OSW-801/panda-chrono.thumb.png",
           "verification": "hardware-verified"
         }
@@ -258,6 +327,49 @@
         "dark"
       ],
       "title": "Pixel Stack",
+      "updated": "2026-12-03"
+    },
+    {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 124760,
+          "file": "builds/OSW-801/ring-telemetry.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/ring-telemetry.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "0b96804e52d18b713b9d851df0aeab3cd0295792116aea68a3ca37377b05b99e",
+          "thumb": "builds/OSW-801/ring-telemetry.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "futuristic-scifi"
+      ],
+      "category": "futuristic-scifi",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Ring Telemetry: ميناء مستقبلي بطابع الخيال العلمي. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "Concentric tick rings and segmented arcs wrap a centred time, with telemetry tucked into the corners. Cool cyan on black, like a flight computer.",
+        "fr": "Ring Telemetry : un cadran futuriste de science-fiction. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "ring-telemetry",
+      "name": "Ring Telemetry",
+      "tags": [
+        "sci-fi-hud",
+        "neo-minimalism",
+        "dark"
+      ],
+      "title": "Ring Telemetry",
       "updated": "2026-12-03"
     },
     {
@@ -481,6 +593,6 @@
       "robot-companion"
     ]
   },
-  "updated": "2026-12-07T22:38:28Z",
+  "updated": "2026-12-07T22:52:09Z",
   "version": 2
 }

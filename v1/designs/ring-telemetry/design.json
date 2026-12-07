@@ -1,0 +1,236 @@
+{
+  "background": {
+    "dither": "auto",
+    "frames": [
+      "bg/bg.png"
+    ],
+    "interval_ms": 0
+  },
+  "canvas": {
+    "h": 280,
+    "shape": "rounded",
+    "w": 240
+  },
+  "categories": [
+    "futuristic-scifi"
+  ],
+  "category": "futuristic-scifi",
+  "components": [
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.hour",
+      "slots": 2,
+      "style": "time_hour",
+      "x": 0.223438,
+      "y": 0.439286
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.minute",
+      "slots": 2,
+      "style": "time_hour",
+      "x": 0.518229,
+      "y": 0.439286
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.weekday",
+      "style": "date_weekday",
+      "x": 0.348958,
+      "y": 0.366071
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.day",
+      "slots": 2,
+      "style": "date_day",
+      "x": 0.483333,
+      "y": 0.366071
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.monthname",
+      "style": "date_monthname",
+      "x": 0.542708,
+      "y": 0.366071
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "steps.count",
+      "slots": 5,
+      "style": "steps_count",
+      "x": 0.297396,
+      "y": 0.5875
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "heart.rate",
+      "slots": 3,
+      "style": "steps_count",
+      "x": 0.512396,
+      "y": 0.5875
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "battery.percent",
+      "slots": 3,
+      "style": "battery_percent",
+      "x": 0.194792,
+      "y": 0.098214
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "battery.percent_sign",
+      "style": "battery_percent_sign",
+      "x": 0.265625,
+      "y": 0.097321
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "weather.temp",
+      "slots": 3,
+      "style": "weather_temp",
+      "x": 0.795833,
+      "y": 0.098214
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "weather.unit",
+      "style": "weather_unit",
+      "x": 0.866667,
+      "y": 0.098214
+    },
+    {
+      "anchor": "top-left",
+      "edge": "reblend",
+      "kind": "battery.icon",
+      "style": "battery_ring",
+      "x": 0.14375,
+      "y": 0.194643
+    }
+  ],
+  "created": "2026-12-03",
+  "description": {
+    "ar": "Ring Telemetry: ميناء مستقبلي بطابع الخيال العلمي. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+    "en": "Concentric tick rings and segmented arcs wrap a centred time, with telemetry tucked into the corners. Cool cyan on black, like a flight computer.",
+    "fr": "Ring Telemetry : un cadran futuriste de science-fiction. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+    "review": [
+      "fr",
+      "ar"
+    ]
+  },
+  "id": "ring-telemetry",
+  "license": "original",
+  "meta": {
+    "author": "OraStyles",
+    "source": "Atelier library concept FUT-03, rendered by docs/design/library/_src (own art; fonts from installed OFL families); no third-party art."
+  },
+  "name": "Ring Telemetry",
+  "preview": {
+    "align": "left",
+    "sample": {
+      "battery.icon": 1,
+      "battery.percent": "82",
+      "battery.percent_sign": 0,
+      "date.day": "2",
+      "date.monthname": 11,
+      "date.weekday": 2,
+      "heart.rate": "72",
+      "steps.count": "6482",
+      "time.hour": "10",
+      "time.minute": "09",
+      "weather.temp": "21",
+      "weather.unit": 0
+    }
+  },
+  "publish": true,
+  "requires": [
+    {
+      "fallback": "skip-component",
+      "name": "heart-rate"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "month-names"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "steps"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "weather"
+    }
+  ],
+  "schema": 1,
+  "styles": {
+    "battery_percent": {
+      "alpha": true,
+      "file": "styles/battery_percent.png",
+      "frames": 14
+    },
+    "battery_percent_sign": {
+      "alpha": true,
+      "file": "styles/battery_percent_sign.png",
+      "frames": 1
+    },
+    "battery_ring": {
+      "alpha": true,
+      "file": "styles/battery_ring.png",
+      "frames": 5
+    },
+    "date_day": {
+      "alpha": true,
+      "file": "styles/date_day.png",
+      "frames": 14
+    },
+    "date_monthname": {
+      "alpha": true,
+      "file": "styles/date_monthname.png",
+      "frames": 24
+    },
+    "date_weekday": {
+      "alpha": true,
+      "file": "styles/date_weekday.png",
+      "frames": 14
+    },
+    "steps_count": {
+      "alpha": true,
+      "file": "styles/steps_count.png",
+      "frames": 14
+    },
+    "time_hour": {
+      "alpha": true,
+      "file": "styles/time_hour.png",
+      "frames": 14
+    },
+    "weather_temp": {
+      "alpha": true,
+      "file": "styles/weather_temp.png",
+      "frames": 14
+    },
+    "weather_unit": {
+      "alpha": true,
+      "file": "styles/weather_unit.png",
+      "frames": 2
+    }
+  },
+  "tags": [
+    "sci-fi-hud",
+    "neo-minimalism",
+    "dark"
+  ],
+  "title": "Ring Telemetry",
+  "updated": "2026-12-03"
+}

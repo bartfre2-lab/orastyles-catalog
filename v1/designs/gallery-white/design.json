@@ -1,0 +1,160 @@
+{
+  "background": {
+    "dither": "auto",
+    "frames": [
+      "bg/bg.png"
+    ],
+    "interval_ms": 0
+  },
+  "canvas": {
+    "h": 280,
+    "shape": "rounded",
+    "w": 240
+  },
+  "categories": [
+    "minimal-elegant"
+  ],
+  "category": "minimal-elegant",
+  "components": [
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.weekday",
+      "style": "date_weekday",
+      "x": 0.1,
+      "y": 0.116964
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.hour",
+      "slots": 2,
+      "style": "time_hour",
+      "x": 0.1,
+      "y": 0.235268
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "time.minute",
+      "slots": 2,
+      "style": "time_hour",
+      "x": 0.421875,
+      "y": 0.235268
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.day",
+      "slots": 2,
+      "style": "date_day",
+      "x": 0.083333,
+      "y": 0.485714
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "date.monthname",
+      "style": "date_monthname",
+      "x": 0.1,
+      "y": 0.873214
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "steps.count",
+      "slots": 5,
+      "style": "steps_count",
+      "x": 0.7,
+      "y": 0.583929
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "heart.rate",
+      "slots": 3,
+      "style": "steps_count",
+      "x": 0.8,
+      "y": 0.748214
+    }
+  ],
+  "created": "2026-12-03",
+  "description": {
+    "ar": "Gallery White: ميناء أنيق وبسيط. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+    "en": "Museum-label layout: small time under a rule, a huge red day number as the headline. Everything is flush left on a strict grid.",
+    "fr": "Gallery White : un cadran épuré et élégant. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+    "review": [
+      "fr",
+      "ar"
+    ]
+  },
+  "id": "gallery-white",
+  "license": "original",
+  "meta": {
+    "author": "OraStyles",
+    "source": "Atelier library concept MIN-04, rendered by docs/design/library/_src (own art; fonts from installed OFL families); no third-party art."
+  },
+  "name": "Gallery White",
+  "preview": {
+    "align": "left",
+    "sample": {
+      "date.day": "02",
+      "date.monthname": 11,
+      "date.weekday": 2,
+      "heart.rate": "72",
+      "steps.count": "6482",
+      "time.hour": "10",
+      "time.minute": "09"
+    }
+  },
+  "publish": true,
+  "requires": [
+    {
+      "fallback": "skip-component",
+      "name": "heart-rate"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "month-names"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "steps"
+    }
+  ],
+  "schema": 1,
+  "styles": {
+    "date_day": {
+      "alpha": true,
+      "file": "styles/date_day.png",
+      "frames": 14
+    },
+    "date_monthname": {
+      "alpha": true,
+      "file": "styles/date_monthname.png",
+      "frames": 24
+    },
+    "date_weekday": {
+      "alpha": true,
+      "file": "styles/date_weekday.png",
+      "frames": 14
+    },
+    "steps_count": {
+      "alpha": true,
+      "file": "styles/steps_count.png",
+      "frames": 14
+    },
+    "time_hour": {
+      "alpha": true,
+      "file": "styles/time_hour.png",
+      "frames": 14
+    }
+  },
+  "tags": [
+    "swiss-international",
+    "editorial-magazine",
+    "light"
+  ],
+  "title": "Gallery White",
+  "updated": "2026-12-03"
+}
