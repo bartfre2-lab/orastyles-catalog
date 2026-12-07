@@ -1,6 +1,49 @@
 {
   "designs": [
     {
+      "animated": false,
+      "builds": {
+        "OSW-801": {
+          "bytes": 111546,
+          "file": "builds/OSW-801/bento-night.bin",
+          "format": "ute-v2",
+          "frames": 1,
+          "interval_ms": 0,
+          "preview": "builds/OSW-801/bento-night.png",
+          "screen": [
+            240,
+            280
+          ],
+          "sha256": "df047a69e6ec5ca5639f35a1be22e81c132db5a30b67afb349702a9f2d868291",
+          "thumb": "builds/OSW-801/bento-night.thumb.png",
+          "verification": "hardware-verified"
+        }
+      },
+      "categories": [
+        "digital-data"
+      ],
+      "category": "digital-data",
+      "created": "2026-12-03",
+      "description": {
+        "ar": "Bento Night: ميناء رقمي غني بالبيانات. الوقت والتاريخ والخطوات ونبض القلب والبطارية بنظرة واحدة.",
+        "en": "A dense dark bento: wide time cell, heart trend, steps bars, battery ring and two small counters. Information-rich but ordered in cells.",
+        "fr": "Bento Night : un cadran numérique riche en données. Heure, date, pas, fréquence cardiaque et batterie d'un coup d'œil.",
+        "review": [
+          "fr",
+          "ar"
+        ]
+      },
+      "id": "bento-night",
+      "name": "Bento Night",
+      "tags": [
+        "neo-minimalism",
+        "clean-digital",
+        "dark"
+      ],
+      "title": "Bento Night",
+      "updated": "2026-12-03"
+    },
+    {
       "animated": true,
       "builds": {
         "OSW-801": {
@@ -24,7 +67,7 @@
         "animated",
         "gaming"
       ],
-      "category": "cyberpunk",
+      "category": "futuristic-scifi",
       "created": "2026-12-02",
       "description": {
         "ar": "لوحة مستقبلية متوهجة مع شخصية متحركة بأسلوب الأنمي. الوقت والتاريخ والخطوات والبطارية بنظرة واحدة.",
@@ -69,7 +112,7 @@
         "animated",
         "digital"
       ],
-      "category": "gaming",
+      "category": "retro-gaming",
       "created": "2026-12-02",
       "description": {
         "ar": "روبوت صغير ودود يعيش على معصمك ويتفاعل مع مرور الوقت. مرح ومتحرك وسهل القراءة.",
@@ -94,98 +137,106 @@
   "store": {
     "categories": [
       {
-        "id": "minimalist",
+        "id": "minimal-elegant",
         "name": {
-          "ar": "بسيط",
-          "en": "Minimalist",
-          "fr": "Minimaliste"
+          "ar": "بسيط وأنيق",
+          "en": "Minimal & Elegant",
+          "fr": "Minimal et élégant"
         },
         "order": 1,
         "review": [
+          "fr",
           "ar"
         ]
       },
       {
-        "id": "anime",
+        "id": "analog-classic",
         "name": {
-          "ar": "أنمي",
-          "en": "Anime",
-          "fr": "Anime"
+          "ar": "تناظري وكلاسيكي",
+          "en": "Analog & Classic",
+          "fr": "Analogique et classique"
         },
         "order": 2,
         "review": [
+          "fr",
           "ar"
         ]
       },
       {
-        "id": "cyberpunk",
+        "id": "digital-data",
         "name": {
-          "ar": "سايبربانك",
-          "en": "Cyberpunk",
-          "fr": "Cyberpunk"
+          "ar": "رقمي وبيانات",
+          "en": "Digital & Data",
+          "fr": "Numérique et données"
         },
         "order": 3,
         "review": [
+          "fr",
           "ar"
         ]
       },
       {
-        "id": "gaming",
+        "id": "futuristic-scifi",
         "name": {
-          "ar": "ألعاب",
-          "en": "Gaming",
-          "fr": "Gaming"
+          "ar": "مستقبلي وخيال علمي",
+          "en": "Futuristic & Sci-Fi",
+          "fr": "Futuriste et science-fiction"
         },
         "order": 4,
         "review": [
+          "fr",
           "ar"
         ]
       },
       {
-        "id": "sports",
+        "id": "retro-gaming",
         "name": {
-          "ar": "رياضة",
-          "en": "Sports",
-          "fr": "Sports"
+          "ar": "كلاسيكي وألعاب",
+          "en": "Retro & Gaming",
+          "fr": "Rétro et jeux vidéo"
         },
         "order": 5,
         "review": [
+          "fr",
           "ar"
         ]
       },
       {
-        "id": "moroccan-football",
+        "id": "nature-scenic",
         "name": {
-          "ar": "كرة القدم المغربية",
-          "en": "Moroccan Football",
-          "fr": "Football marocain"
+          "ar": "طبيعة ومناظر",
+          "en": "Nature & Scenic",
+          "fr": "Nature et paysages"
         },
         "order": 6,
         "review": [
+          "fr",
           "ar"
         ]
       },
       {
-        "id": "classic",
+        "id": "art-creative",
         "name": {
-          "ar": "كلاسيكي",
-          "en": "Classic",
-          "fr": "Classique"
+          "ar": "فن وإبداع",
+          "en": "Art & Creative",
+          "fr": "Art et créativité"
         },
         "order": 7,
         "review": [
+          "fr",
           "ar"
         ]
       },
       {
-        "id": "luxury",
+        "id": "sport-outdoor",
         "name": {
-          "ar": "فاخر",
-          "en": "Luxury",
-          "fr": "Luxe"
+          "ar": "رياضة وهواء طلق",
+          "en": "Sport & Outdoor",
+          "fr": "Sport et plein air"
         },
         "order": 8,
         "review": [
+          "fr",
           "ar"
         ]
       }
@@ -215,6 +266,6 @@
       "robot-companion"
     ]
   },
-  "updated": "2026-12-03T11:42:02Z",
+  "updated": "2026-12-07T22:31:48Z",
   "version": 2
 }
