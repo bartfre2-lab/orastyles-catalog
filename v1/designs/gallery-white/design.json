@@ -1,6 +1,6 @@
 {
   "background": {
-    "dither": "none",
+    "dither": "auto",
     "frames": [
       "bg/bg.png"
     ],
@@ -63,9 +63,10 @@
       "anchor": "top-left",
       "edge": "keep",
       "kind": "steps.count",
-      "slots": 5,
+      "scale": 0.75,
+      "slots": 6,
       "style": "steps_count",
-      "x": 0.7,
+      "x": 0.741667,
       "y": 0.583929
     },
     {

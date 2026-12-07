@@ -1,6 +1,6 @@
 {
   "background": {
-    "dither": "none",
+    "dither": "auto",
     "frames": [
       "bg/bg.png"
     ],
@@ -47,10 +47,37 @@
       "anchor": "top-left",
       "edge": "reblend",
       "kind": "time.hand.second",
-      "pivot_y": 8,
+      "pivot_y": 9,
       "style": "hand_cap",
       "x": 0.5,
       "y": 0.503571
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "steps.count",
+      "slots": 6,
+      "style": "date_day",
+      "x": 0.233333,
+      "y": 0.45
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "heart.rate",
+      "slots": 3,
+      "style": "date_day",
+      "x": 0.654167,
+      "y": 0.45
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "battery.percent",
+      "slots": 3,
+      "style": "date_day",
+      "x": 0.4625,
+      "y": 0.689286
     }
   ],
   "created": "2026-12-03",
@@ -73,13 +100,24 @@
   "preview": {
     "align": "left",
     "sample": {
-      "date.day": "02"
+      "battery.percent": "82",
+      "date.day": "02",
+      "heart.rate": "72",
+      "steps.count": "6482"
     }
   },
   "publish": true,
   "requires": [
     {
       "name": "hands"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "steps"
+    },
+    {
+      "fallback": "skip-component",
+      "name": "heart-rate"
     }
   ],
   "schema": 1,

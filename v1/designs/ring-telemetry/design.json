@@ -1,6 +1,6 @@
 {
   "background": {
-    "dither": "none",
+    "dither": "auto",
     "frames": [
       "bg/bg.png"
     ],
@@ -39,7 +39,7 @@
       "edge": "keep",
       "kind": "date.weekday",
       "style": "date_weekday",
-      "x": 0.348958,
+      "x": 0.323958,
       "y": 0.366071
     },
     {
@@ -48,7 +48,7 @@
       "kind": "date.day",
       "slots": 2,
       "style": "date_day",
-      "x": 0.483333,
+      "x": 0.4625,
       "y": 0.366071
     },
     {
@@ -56,7 +56,7 @@
       "edge": "keep",
       "kind": "date.monthname",
       "style": "date_monthname",
-      "x": 0.542708,
+      "x": 0.563541,
       "y": 0.366071
     },
     {
@@ -65,7 +65,7 @@
       "kind": "steps.count",
       "slots": 5,
       "style": "steps_count",
-      "x": 0.297396,
+      "x": 0.280729,
       "y": 0.5875
     },
     {
@@ -74,7 +74,7 @@
       "kind": "heart.rate",
       "slots": 3,
       "style": "steps_count",
-      "x": 0.512396,
+      "x": 0.529063,
       "y": 0.5875
     },
     {
@@ -83,7 +83,7 @@
       "kind": "battery.percent",
       "slots": 3,
       "style": "battery_percent",
-      "x": 0.194792,
+      "x": 0.178125,
       "y": 0.098214
     },
     {
@@ -91,7 +91,7 @@
       "edge": "keep",
       "kind": "battery.percent_sign",
       "style": "battery_percent_sign",
-      "x": 0.265625,
+      "x": 0.282292,
       "y": 0.097321
     },
     {
@@ -100,7 +100,7 @@
       "kind": "weather.temp",
       "slots": 3,
       "style": "weather_temp",
-      "x": 0.795833,
+      "x": 0.779166,
       "y": 0.098214
     },
     {
@@ -108,7 +108,7 @@
       "edge": "keep",
       "kind": "weather.unit",
       "style": "weather_unit",
-      "x": 0.866667,
+      "x": 0.883334,
       "y": 0.098214
     },
     {
@@ -118,6 +118,15 @@
       "style": "battery_ring",
       "x": 0.14375,
       "y": 0.194643
+    },
+    {
+      "anchor": "top-left",
+      "edge": "keep",
+      "kind": "calories.count",
+      "slots": 4,
+      "style": "steps_count",
+      "x": 0.216667,
+      "y": 0.907143
     }
   ],
   "created": "2026-12-03",
@@ -143,6 +152,7 @@
       "battery.icon": 1,
       "battery.percent": "82",
       "battery.percent_sign": 0,
+      "calories.count": "312",
       "date.day": "2",
       "date.monthname": 11,
       "date.weekday": 2,

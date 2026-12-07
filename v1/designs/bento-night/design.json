@@ -1,6 +1,6 @@
 {
   "background": {
-    "dither": "none",
+    "dither": "auto",
     "frames": [
       "bg/bg.png"
     ],
@@ -21,7 +21,7 @@
       "edge": "keep",
       "kind": "date.weekday",
       "style": "date_weekday",
-      "x": 0.108333,
+      "x": 0.091666,
       "y": 0.158929
     },
     {
@@ -30,7 +30,7 @@
       "kind": "date.day",
       "slots": 2,
       "style": "date_day",
-      "x": 0.233542,
+      "x": 0.221042,
       "y": 0.158929
     },
     {
@@ -38,7 +38,7 @@
       "edge": "keep",
       "kind": "date.monthname",
       "style": "date_monthname",
-      "x": 0.28375,
+      "x": 0.304583,
       "y": 0.158929
     },
     {
@@ -65,7 +65,7 @@
       "kind": "weather.temp",
       "slots": 3,
       "style": "weather_temp",
-      "x": 0.803125,
+      "x": 0.782292,
       "y": 0.192857
     },
     {
@@ -73,7 +73,7 @@
       "edge": "keep",
       "kind": "weather.unit",
       "style": "weather_unit",
-      "x": 0.878125,
+      "x": 0.898958,
       "y": 0.192857
     },
     {
