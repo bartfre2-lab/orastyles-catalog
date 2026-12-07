@@ -92,7 +92,7 @@
       "animated": false,
       "builds": {
         "OSW-801": {
-          "bytes": 308814,
+          "bytes": 172722,
           "file": "builds/OSW-801/frosted-dawn.bin",
           "format": "ute-v2",
           "frames": 1,
@@ -102,7 +102,7 @@
             240,
             280
           ],
-          "sha256": "a7e74bea67ceaf46fc133e6b4249d783dcdad54bf433f43c634ebc28420123c1",
+          "sha256": "d43b416bfa49212441fe8a86148c592af61aad908be7bcc6dca568afa7d87ad1",
           "thumb": "builds/OSW-801/frosted-dawn.thumb.png",
           "verification": "hardware-verified"
         }
@@ -593,6 +593,6 @@
       "robot-companion"
     ]
   },
-  "updated": "2026-12-07T22:52:09Z",
+  "updated": "2026-12-07T22:52:58Z",
   "version": 2
 }

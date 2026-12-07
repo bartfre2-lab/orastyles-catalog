@@ -1,6 +1,6 @@
 {
   "background": {
-    "dither": "auto",
+    "dither": "none",
     "frames": [
       "bg/bg.png"
     ],
